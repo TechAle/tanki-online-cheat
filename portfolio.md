@@ -10,6 +10,8 @@ languages: [JavaScript]
 types: [tool, game]
 priority: 5
 status: finished
+start_date: 2026-07
+end_date: 2026-07
 ---
 
 ## Contesto
