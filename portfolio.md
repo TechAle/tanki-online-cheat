@@ -1,18 +1,19 @@
 ---
 name: "Tanki Online: analisi del client"
-tagline: Dentro il rendering di un gioco online
-description: Esperimento di reverse engineering su un client WebGL, senza avere il codice sorgente. Hook del contesto grafico, shader sostituiti a runtime, lettura del protocollo binario e un pannello per provare le modifiche.
-highlight: WebGL · reverse engineering · non mantenuto
+tagline: Dentro il rendering di un gioco WebGL
+description: Reverse engineering di un client WebGL senza sorgente, con hook sul contesto grafico, shader GLSL sostituiti a runtime e lettura del protocollo binario tramite DataView. Studio personale, non un prodotto.
+highlight: WebGL · GLSL · protocollo binario
 stack:
-  - JavaScript
-  - WebGL
-languages: [JavaScript]
+  linguaggi: [JavaScript]
+  giochi: [WebGL]
 types: [tool, game]
 priority: 5
 status: finished
 start_date: 2026-07
 end_date: 2026-07
 ---
+
+Un tuffo nel client WebGL di un gioco senza sorgente, tra hook, shader e protocollo binario.
 
 ## Contesto
 
