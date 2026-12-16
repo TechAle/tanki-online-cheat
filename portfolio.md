@@ -6,7 +6,7 @@ highlight: WebGL · GLSL · protocollo binario
 stack:
   linguaggi: [JavaScript]
   giochi: [WebGL]
-types: [tool, game]
+types: [tool, game, sicurezza]
 priority: 5
 status: finished
 start_date: 2026-07
